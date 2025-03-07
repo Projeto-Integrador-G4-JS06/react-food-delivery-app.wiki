@@ -44,6 +44,11 @@
 
 | Item                         | Tecnologia |
 | ---------------------------- | ---------- |
+| **Biblioteca**               | React      |
+| **Requisições**              | Axios      |
+| **Ferramenta de Build**      | Vite       |
+| **Estilização**              | Tailwind   |
+| **Linguagem**                | TypeScript |
 | **Servidor**                 | Node.js    |
 | **Linguagem de Programação** | TypeScript |
 | **Framework**                | Nest.js    |
@@ -52,6 +57,7 @@
 | **Deploy**                   | Render     |
 | **Documentação da API**      | Swagger    |
 | **Banco de dados da nuvem**  | PostgreSQL |
+
 
 </div>
 
