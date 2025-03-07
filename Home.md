@@ -85,11 +85,10 @@ O sistema permite o cadastro do usuário como cliente ou fornecedor. Fornecedore
 
 <br>
 
-- Pode cadastrar e visualizar produtos;
+- Pode cadastrar e visualizar produtos e categorias;
 
 - Pode realizar pedidos (registrados apenas em memória ou em um sistema externo, já que não há uma tabela Pedido);
 
-- Pode pertencer a diferentes perfis (exemplo: Cliente ou Fornecedor).
 
 <br>
 
@@ -99,7 +98,7 @@ O sistema permite o cadastro do usuário como cliente ou fornecedor. Fornecedore
 
 - Está vinculado a uma categoria;
 
-- Pode ser criado apenas por determinados tipos de usuários (Fornecedores);
+- Pode ser criado apenas se o usuário estiver logado na plataforma;
 
 - Pode ter atributos como: nome, descrição, preço, etc.
 
@@ -123,11 +122,8 @@ O sistema permite o cadastro do usuário como cliente ou fornecedor. Fornecedore
 
 <br>
 
-* Fornecedores podem cadastrar e gerenciar produtos (criar, atualizar, excluir, etc.);
+* Usuários podem cadastrar e gerenciar produtos e categorias (criar, atualizar, excluir, etc.);
 
-* Clientes podem visualizar produtos e adicionar ao carrinho;
-
-* A distinção entre esses dois tipos de perfis pode ser feita em um campo da tabela **"tb_usuarios"** chamado **"tipo"**, no qual aceitará os seguintes valores: **"fornecedor"** ou **"cliente"**.
 
 <br>
 
@@ -136,10 +132,6 @@ O sistema permite o cadastro do usuário como cliente ou fornecedor. Fornecedore
 <br>
 
 * Produtos podem ser filtrados por categoria;
-
-* Apenas usuários com permissão de fornecedor podem cadastrar produtos;
-
-* Produtos podem ter os status: **"Disponível"** ou **"Indisponível"**.
 
 <br>
 
